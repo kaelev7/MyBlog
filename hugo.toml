@@ -1,0 +1,56 @@
+baseURL = 'https://kaelev7.net/'
+locale = 'en-us'
+title = 'My Blog'
+theme = 'hextra'
+
+[markup.highlight]
+  noClasses = false
+
+[params]
+  [params.theme]
+    displayToggle = true
+
+  navbar.logo.width = 300
+  navbar.logo.height = 100
+
+  [params.giscus]
+    enable = true
+    repo = "kaelev7/MyBlog"
+    repoId = "R_kgDOSGYpMg"
+    category = "Comments"
+    categoryId = "DIC_kwDOSGYpMs4C7KtL"
+    mapping = "pathname"
+    reactions = "1"
+    emitMetadata = "0"
+    theme = "dark"
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    weight = 1
+  [languages.de]
+    languageName = "Deutsch"
+    weight = 2
+
+[menu]
+  [[menu.main]]
+    name = "Theme"
+    weight = 10
+    [menu.main.params]
+      type = "theme-toggle"
+      label = false
+
+  [[menu.main]]
+    name = "Language"
+    weight = 11
+    [menu.main.params]
+      type = "language-switch"
+      label = false
+      icon = "translate"
+
+  [[menu.main]]
+    name = "GitHub"
+    weight = 12
+    url = "https://github.com/kaelev7"
+    [menu.main.params]
+      icon = "github"

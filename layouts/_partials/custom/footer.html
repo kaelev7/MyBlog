@@ -1,0 +1,24 @@
+{{- $context := .context -}} {{- $switchesVisible := .switchesVisible -}} {{-
+$copyrightVisible := .copyrightVisible -}} {{- /* Determine legal page URLs
+based on current language */ -}} {{- $impressumURL := "en/impressum" -}} {{-
+$privacyURL := "en/privacy" -}} {{- if eq $context.Language.Lang "de" -}} {{-
+$impressumURL = "de/impressum" -}} {{- $privacyURL = "de/datenschutz" -}} {{-
+end -}}
+
+<div
+    class="hx:flex hx:flex-col hx:items-center hx:gap-4 hx:py-6 hx:md:flex-row hx:md:justify-center"
+>
+    <div class="hx:flex hx:gap-4 hx:text-sm">
+        <a
+            href="{{ $impressumURL | relURL }}"
+            class="hx:text-current hx:hover:underline"
+            >{{ (T "impressum") | default "Impressum" }}</a
+        >
+        <span class="hx:text-gray-400 hx:dark:text-gray-500">|</span>
+        <a
+            href="{{ $privacyURL | relURL }}"
+            class="hx:text-current hx:hover:underline"
+            >{{ (T "privacy") | default "Privacy Policy" }}</a
+        >
+    </div>
+</div>
