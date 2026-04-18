@@ -1,4 +1,4 @@
-baseURL = 'https://kaelev7.net/'
+baseURL = 'https://kaelev7.github.io/MyBlog/'
 locale = 'en-us'
 title = 'My Blog'
 theme = 'hextra'
