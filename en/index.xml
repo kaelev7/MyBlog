@@ -1,0 +1,60 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>My Blog – Ens</title><link>https://kaelev7.github.io/MyBlog/en/</link><description>Recent content in Ens on My Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><atom:link href="https://kaelev7.github.io/MyBlog/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Legal Notice</title><link>https://kaelev7.github.io/MyBlog/en/impressum/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaelev7.github.io/MyBlog/en/impressum/</guid><description>
+&lt;h2&gt;Legal Notice&lt;span class="hx:absolute hx:-mt-20" id="legal-notice"&gt;&lt;/span&gt;
+&lt;a href="#legal-notice" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Information according to § 5 TMG (German Telemedia Act)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Operator of this website:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Jörg Maier&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Email: &lt;a href="mailto:joerg@kaelev7.net"&gt;joerg@kaelev7.net&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Hosting&lt;span class="hx:absolute hx:-mt-20" id="hosting"&gt;&lt;/span&gt;
+&lt;a href="#hosting" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;This website is hosted on GitHub Pages.&lt;/p&gt;
+&lt;p&gt;GitHub, Inc.
+88 Colin P. Kelly Jr. Street
+San Francisco, CA 94107
+USA&lt;/p&gt;
+&lt;h2&gt;Liability Notice&lt;span class="hx:absolute hx:-mt-20" id="liability-notice"&gt;&lt;/span&gt;
+&lt;a href="#liability-notice" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;I am not responsible for the content of external links. The operators of the linked pages are solely responsible for their content.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>https://kaelev7.github.io/MyBlog/en/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaelev7.github.io/MyBlog/en/privacy/</guid><description>
+&lt;h2&gt;Privacy Policy&lt;span class="hx:absolute hx:-mt-20" id="privacy-policy"&gt;&lt;/span&gt;
+&lt;a href="#privacy-policy" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h3&gt;Controller&lt;span class="hx:absolute hx:-mt-20" id="controller"&gt;&lt;/span&gt;
+&lt;a href="#controller" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;Jörg Maier
+Email: &lt;a href="mailto:joerg@kaelev7.net"&gt;joerg@kaelev7.net&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;What data do we collect?&lt;span class="hx:absolute hx:-mt-20" id="what-data-do-we-collect"&gt;&lt;/span&gt;
+&lt;a href="#what-data-do-we-collect" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;h4&gt;Comments (Giscus)&lt;span class="hx:absolute hx:-mt-20" id="comments-giscus"&gt;&lt;/span&gt;
+&lt;a href="#comments-giscus" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h4&gt;&lt;p&gt;This website uses &lt;strong&gt;Giscus&lt;/strong&gt; as a commenting system. Giscus is an open-source service based on GitHub.&lt;/p&gt;
+&lt;p&gt;When you leave a comment, the following data is processed by Giscus and GitHub:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Your GitHub username (if you are logged in with GitHub)&lt;/li&gt;
+&lt;li&gt;The content of the comments you submit&lt;/li&gt;
+&lt;li&gt;Timestamp of the comment&lt;/li&gt;
+&lt;li&gt;Your GitHub profile picture (if available)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Legal basis:&lt;/strong&gt; Your consent according to Art. 6 para. 1 lit. a GDPR.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Purpose:&lt;/strong&gt; To enable comments and interaction on this website.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Storage duration:&lt;/strong&gt; Your data will be stored as long as the comment exists and you do not delete it. You can manage and delete your comments via your GitHub account.&lt;/p&gt;
+&lt;p&gt;For more information, please see the &lt;a href="https://giscus.app"target="_blank" rel="noopener"&gt;Giscus documentation&lt;/a&gt; and the &lt;a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"target="_blank" rel="noopener"&gt;GitHub Privacy Statement&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;Server Log Files&lt;span class="hx:absolute hx:-mt-20" id="server-log-files"&gt;&lt;/span&gt;
+&lt;a href="#server-log-files" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;This website is hosted on GitHub Pages. GitHub automatically collects information that your browser transmits (so-called &amp;ldquo;server log files&amp;rdquo;). These include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Browser type and browser version&lt;/li&gt;
+&lt;li&gt;Operating system used&lt;/li&gt;
+&lt;li&gt;Referrer URL&lt;/li&gt;
+&lt;li&gt;Hostname of the accessing computer&lt;/li&gt;
+&lt;li&gt;Time of the server request&lt;/li&gt;
+&lt;li&gt;IP address&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This data cannot be assigned to specific persons. This data will not be merged with other data sources. GitHub stores this information for analysis purposes.&lt;/p&gt;
+&lt;h3&gt;Your Rights&lt;span class="hx:absolute hx:-mt-20" id="your-rights"&gt;&lt;/span&gt;
+&lt;a href="#your-rights" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;According to the GDPR, you have the following rights:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Right of access&lt;/strong&gt; to the data stored about you (Art. 15 GDPR)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right to rectification&lt;/strong&gt; of incorrect data (Art. 16 GDPR)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right to erasure&lt;/strong&gt; of your data (Art. 17 GDPR)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right to restriction&lt;/strong&gt; of processing (Art. 18 GDPR)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right to data portability&lt;/strong&gt; (Art. 20 GDPR)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right to object&lt;/strong&gt; to processing (Art. 21 GDPR)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To exercise these rights, please contact the email address listed above.&lt;/p&gt;
+&lt;h3&gt;Security Measures&lt;span class="hx:absolute hx:-mt-20" id="security-measures"&gt;&lt;/span&gt;
+&lt;a href="#security-measures" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;This website uses HTTPS encryption for the secure transmission of your data.&lt;/p&gt;
+&lt;h3&gt;Changes to this Privacy Policy&lt;span class="hx:absolute hx:-mt-20" id="changes-to-this-privacy-policy"&gt;&lt;/span&gt;
+&lt;a href="#changes-to-this-privacy-policy" class="subheading-anchor" aria-label="Permalink for this section"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;I reserve the right to amend this Privacy Policy in the event of changes in the legal regulations or changes to my services.&lt;/p&gt;
+&lt;p&gt;As of: April 2025&lt;/p&gt;</description></item></channel></rss>
